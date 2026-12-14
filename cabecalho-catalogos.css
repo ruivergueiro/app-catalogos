@@ -24,14 +24,10 @@ header.coprax-app-header {
   gap: 12px;
 }
 .coprax-app-brand img {
-  box-sizing: content-box;
   display: block;
   flex: 0 0 auto;
-  width: clamp(75px, 13vw, 112px);
+  width: clamp(80px, 13vw, 104px);
   height: auto;
-  padding: 7px;
-  border-radius: 6px;
-  background: #fff;
 }
 .coprax-app-brand strong,
 .coprax-app-brand span {
