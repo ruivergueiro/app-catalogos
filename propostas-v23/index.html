@@ -82,7 +82,7 @@ async function refreshErpPrices(){
 async function load(){
  await api('files/1OSgjJ0YH4bZ-xIOyjDXW4nWORWSGOEpT?fields=id');
  const meta=await(await api('files/'+file+'?fields=id,parents,mimeType')).json();
- if(!meta.parents?.includes('1NJlLiGxGvyikqjjjrvtc27kewUDtjehX'))throw Error('Base fora da pasta autorizada.');
+ if(!meta.parents?.includes('1y165-nmdbt1hspk0LjIKzpadBUwqkh5D'))throw Error('Base fora da pasta autorizada.');
  if(meta.mimeType!==excelType)throw Error('Formato inesperado da base.');
  baseProducts=buildBaseProducts(sourceRows(await readWorkbook(file),'BASE MASTER',['CÓDIGO','DESIGNAÇÃO','QT SC','QT SCO','QT CX','QT CXM']));
  erpVersion='';
