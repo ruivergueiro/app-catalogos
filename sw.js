@@ -1,9 +1,9 @@
-const shellCache = "catalogos-shell-v223";
+const shellCache = "catalogos-shell-v224";
 const scopeRoot = new URL("./", self.location.href);
 const shellFiles = [
-  "./", "./index.html", "./?v=2.2.2", "./app.js?v=2.2.2", "./manifest.json?v=1.6",
-  "./catalogos-propostas-180.png?v=1.6", "./catalogos-propostas-192.png?v=1.6",
-  "./catalogos-propostas-512.png?v=1.6", "./cabecalho-catalogos.css?v=1.6",
+  "./", "./index.html", "./?v=2.2.3", "./app.js?v=2.2.3", "./manifest.json?v=1.7",
+  "./centro-documental-180.png?v=1.7", "./centro-documental-192.png?v=1.7",
+  "./centro-documental-512.png?v=1.7", "./cabecalho-catalogos.css?v=1.7",
   "./coprax-cabecalho-catalogos.png"
 ];
 self.addEventListener("install", event => {
