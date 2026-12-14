@@ -1,0 +1,74 @@
+header.coprax-app-header {
+  box-sizing: border-box;
+  display: block;
+  max-width: none;
+  padding: 0;
+  background: #152e29;
+  color: #fff;
+}
+.coprax-app-bar {
+  box-sizing: border-box;
+  width: min(100%, 720px);
+  margin: 0 auto;
+  padding: 13px 18px;
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+}
+.coprax-app-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.coprax-app-brand img {
+  box-sizing: content-box;
+  display: block;
+  flex: 0 0 auto;
+  width: clamp(75px, 13vw, 112px);
+  height: auto;
+  padding: 7px;
+  border-radius: 6px;
+  background: #fff;
+}
+.coprax-app-brand strong,
+.coprax-app-brand span {
+  display: block;
+}
+.coprax-app-brand strong {
+  font-size: clamp(.98rem, 3vw, 1.18rem);
+  line-height: 1.17;
+}
+.coprax-app-brand span {
+  margin-top: 3px;
+  color: #d4e6df;
+  font-size: .75rem;
+  line-height: 1.25;
+}
+.coprax-app-back {
+  color: #fff;
+  text-underline-offset: 3px;
+}
+.catalogos-proposals .coprax-app-bar {
+  width: min(100%, 1200px);
+}
+@media screen {
+  body.catalogos-proposals {
+    margin: 0;
+  }
+  .catalogos-proposals main {
+    box-sizing: border-box;
+    width: calc(100% - 24px);
+    margin: 12px auto;
+  }
+  .catalogos-proposals main > img {
+    display: none;
+  }
+}
+@media print {
+  header.coprax-app-header {
+    display: none !important;
+  }
+}
