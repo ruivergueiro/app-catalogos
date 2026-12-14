@@ -68,3 +68,17 @@ header.coprax-app-header {
     display: none !important;
   }
 }
+
+.coprax-app-header #login {
+  background: #fff;
+  color: #152e29;
+  font-weight: 700;
+}
+.coprax-app-header #login:hover {
+  background: #e8f1ec;
+}
+.coprax-app-header #login:focus-visible,
+.coprax-app-header .coprax-app-back:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}

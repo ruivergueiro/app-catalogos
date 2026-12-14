@@ -1,9 +1,9 @@
-const shellCache = "catalogos-shell-v225";
+const shellCache = "catalogos-shell-v226";
 const scopeRoot = new URL("./", self.location.href);
 const shellFiles = [
-  "./", "./index.html", "./?v=2.2.4", "./app.js?v=2.2.4", "./manifest.json?v=1.8",
+  "./", "./index.html", "./?v=2.2.5", "./app.js?v=2.2.5", "./manifest.json?v=1.9",
   "./centro-documental-180.png?v=1.8", "./centro-documental-192.png?v=1.8",
-  "./centro-documental-512.png?v=1.8", "./cabecalho-catalogos.css?v=1.8"
+  "./centro-documental-512.png?v=1.8", "./cabecalho-catalogos.css?v=1.9"
 ];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(shellCache).then(cache =>
