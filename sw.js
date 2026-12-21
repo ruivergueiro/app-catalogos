@@ -1,7 +1,7 @@
-const shellCache = "catalogos-shell-v227";
+const shellCache = "catalogos-shell-v228";
 const scopeRoot = new URL("./", self.location.href);
 const shellFiles = [
-  "./", "./index.html", "./?v=2.2.5", "./app.js?v=2.2.6", "./manifest.json?v=1.9",
+  "./", "./index.html", "./?v=2.2.5", "./app.js?v=2.2.11", "./manifest.json?v=1.9",
   "./centro-documental-180.png?v=1.8", "./centro-documental-192.png?v=1.8",
   "./centro-documental-512.png?v=1.8", "./cabecalho-catalogos.css?v=1.9"
 ];
